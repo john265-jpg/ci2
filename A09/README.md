@@ -1,0 +1,48 @@
+
+
+git clone git@github.com:john265-jpg/ci2.git
+
+
+
+https://github.com/openbabel/openbabel/blob/master/data/babel\_povray3.inc // do rovankého súboru priložiť tento dokument
+
+
+
+https://github.com/openbabel/openbabel/releases // stiahnuť exe verziu ktorá sa klikadlami jednoducho nainštaluje
+
+https://www.povray.org/download/ // stiahnuť exe verziu ktorá sa klikadlami jednoducho nainštaluje (stiahne sa následne editor ktorý je potrebné tiež stiahnuť)
+
+
+
+vi app.py // jemné úpravy programu z predošlej úlohy primárne pridanie správnych úprav na tvorbu molekuly
+
+
+
+python -m venv venv // to isté ako úloha 8
+
+
+
+venv\\Scripts\\Activate.ps1 // sfunkcionalizuje špecifické jednotky programu
+
+
+
+python3 app.py
+
+
+
+ctrl+click na link prenesie na funkčnú stránku
+
+
+
+
+
+git add A09
+
+
+
+git commit -m "3d apka"
+
+
+
+git push
+
