@@ -23,10 +23,8 @@ python -m playwright codegen --target=python http://127.0.0.1:5000/ # z toho po 
 
 
 
-vi test\_web.py # popísané priebehy vstupov a výstupov
+vi test\_web.py # popísané priebehy vstupov a výstupou
 
 
 
 python3 -m pytest test\_web.py -v # výpis zistených chýb v kóde následne opravené
-
-
