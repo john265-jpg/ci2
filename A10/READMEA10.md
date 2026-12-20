@@ -10,10 +10,9 @@ python -m pip install pytest-playwright #potrebné na to čo za operácie prebie
 
 playwright install chromium # kontrolný package
 
-python -m venv venv # zapnutie stránky
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass # niečo z povoleniami práce v prostredí a zapínaní stránok
-
-venv\\Scripts\\activate.ps1 # nutný pre kontrolu
+python -m venv venv # vytvorenie funkcií virtuálneho sprostredia
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass # niečo z povoleniami práce v prostredí
+venv\Scripts\activate.ps1 # zapnutie virtuálneho prostrediau
 
 python app.py # zapne stránku nutné mať akvivované počas celého procesu kontroly
 
