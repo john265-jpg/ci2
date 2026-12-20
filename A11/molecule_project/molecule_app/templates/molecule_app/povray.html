@@ -1,0 +1,43 @@
+{% extends 'molecule_app/base.html' %}
+
+{% block title %}Povray - Molecule Project{% endblock %}
+
+{% block content %}
+
+<h2>3D Molecular Visualization</h2>
+
+<p>Enter the SMILES representation of a molecule:</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input
+        type="text"
+        name="smiles"
+        placeholder="Enter SMILES..."
+        value="{{ smiles }}"
+        required
+    >
+
+    <button type="submit">Generate 3D Image</button>
+</form>
+
+{% if error %}
+    <p class="error">{{ error }}</p>
+{% endif %}
+
+{% if image_url %}
+
+    <div class="result">
+
+        <h3>Generated Molecular Structure</h3>
+
+        <img src="{{ image_url }}" alt="3D molecular structure">
+
+        <p>SMILES: {{ smiles }}</p>
+
+    </div>
+
+{% endif %}
+
+{% endblock %}

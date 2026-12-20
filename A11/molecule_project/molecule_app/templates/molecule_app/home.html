@@ -1,0 +1,41 @@
+{% extends 'molecule_app/base.html' %}
+
+{% block title %}Home - Molecule Project{% endblock %}
+
+{% block content %}
+
+<h2>Welcome to the Molecule Project!</h2>
+
+<p>
+    This application provides two tools for working with chemical molecules.
+    You can search for molecular information in the ChEMBL database
+    or generate a 3D visualization of a molecule.
+</p>
+
+<div class="result">
+    <h3>1. ChEMBL Database</h3>
+
+    <p>
+        Enter a SMILES molecular representation and retrieve
+        information about the molecule from the ChEMBL database.
+    </p>
+
+    <a href="{% url 'chembl' %}">
+        <button>Open ChEMBL</button>
+    </a>
+</div>
+
+<div class="result">
+    <h3>2. Povray – 3D Visualization</h3>
+
+    <p>
+        Enter a SMILES molecular representation and generate
+        a 3D image of the molecule using POV-Ray.
+    </p>
+
+    <a href="{% url 'povray' %}">
+        <button>Open Povray</button>
+    </a>
+</div>
+
+{% endblock %}

@@ -1,0 +1,63 @@
+{% extends 'molecule_app/base.html' %}
+
+{% block title %}ChEMBL - Molecule Project{% endblock %}
+
+{% block content %}
+
+<h2>ChEMBL Molecular Search</h2>
+
+<p>Enter the SMILES representation of a molecule:</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input
+        type="text"
+        name="smiles"
+        placeholder="Enter SMILES..."
+        value="{{ smiles }}"
+        required
+    >
+
+    <button type="submit">Search ChEMBL</button>
+</form>
+
+{% if error %}
+    <p class="error">{{ error }}</p>
+{% endif %}
+
+{% if results %}
+
+    <h3>Search Results</h3>
+
+    {% for molecule in results %}
+
+        <div class="result">
+
+            <p>
+                <strong>ChEMBL ID:</strong>
+                {{ molecule.molecule_chembl_id }}
+            </p>
+
+            <p>
+                <strong>Preferred Name:</strong>
+                {{ molecule.pref_name|default:"Not available" }}
+            </p>
+
+            <p>
+                <strong>Formula:</strong>
+                {{ molecule.molecule_properties.full_molformula|default:"Not available" }}
+            </p>
+
+            <p>
+                <strong>Molecular Weight:</strong>
+                {{ molecule.molecule_properties.full_mwt|default:"Not available" }}
+            </p>
+
+        </div>
+
+    {% endfor %}
+
+{% endif %}
+
+{% endblock %}
