@@ -14,11 +14,10 @@ vi app.py # jemné úpravy programu z predošlej úlohy primárne pridanie sprá
 
 
 
-python -m venv venv # to isté ako úloha 8
 
-
-
-venv\\Scripts\\Activate.ps1 # sfunkcionalizuje špecifické jednotky programu
+python -m venv venv # vytvorenie funkcií virtuálneho sprostredia
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass # niečo z povoleniami práce v prostredí
+venv\Scripts\activate.ps1 # zapnutie virtuálneho prostredia
 
 
 python3 app.py
